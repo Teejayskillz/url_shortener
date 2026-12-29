@@ -7,7 +7,7 @@
     <meta name="keywords" content="download, waiting page, {{ url_title }}, file download, VIP download, NZDWorld">
     <meta name="monetag" content="0224e12563b715fdf6987f5f58ca1e18">
 
-    <title>{% if is_vip_ad_free %}👑 VIP Instant Download - {{ url_title }}{% else %}Your Download Is Ready - {{ url_title }}{% endif %}</title>
+    <title>{% if is_vip_ad_free %}👑 VIP Instant Download - {{ url_title }}{% else %}Your Movie Is Ready - {{ url_title }}{% endif %}</title>
 
     {% if not is_vip_ad_free %}
     <!-- Ad Network Script (Suppressed for VIP Users) -->
@@ -132,12 +132,12 @@
                 {% else %}
                     <button id="downloadButton"
                             class="w-full max-w-md mx-auto py-4 px-6 text-lg font-semibold text-white bg-emerald-600 rounded-xl shadow-md hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-emerald-500 transform hover:-translate-y-1 active:translate-y-0">
-                        Get Download Link
+                        Get Link
                     </button>
                 {% endif %}
             </div>
 
-            <!-- SEO Backlinks & Main Blog Attribution -->
+            <!-- SEO Backlinks & Main Blog Attribution 
             <div class="mt-10 pt-6 border-t border-slate-100 text-sm text-slate-500">
                 <p>
                     Looking for more movies, series & premium content? Visit 
@@ -148,16 +148,16 @@
                         </svg>
                     </a>
                 </p>
-            </div>
+            </div> -->
 
         </div>
 
-        <!-- Footer -->
+        <!-- Footer 
         <footer class="text-center mt-8 text-slate-400 text-sm space-y-2">
             <p>
                 Powered by <a href="{{ main_blog_url }}" target="_blank" rel="noopener" class="font-medium text-slate-600 hover:text-emerald-600 hover:underline">NZDWorld Main Blog</a> &bull; Secure VIP CDN Download Gateway
             </p>
-        </footer>
+        </footer> -->
     </div>
 
     {% if not is_vip_ad_free %}
